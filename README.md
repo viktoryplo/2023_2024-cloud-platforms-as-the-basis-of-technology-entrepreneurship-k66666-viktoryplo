@@ -1,0 +1,1 @@
+# 2023_2024-cloud-platforms-as-the-basis-of-technology-entrepreneurship-k66666-viktoryplo
